@@ -1,0 +1,7 @@
+{
+  "min_debris_distance_m": 68.00735254367721,
+  "fuel_used_kg": 0.02753093225554437,
+  "terminal_position_error_m": 139.67247603556206,
+  "max_thrust_N": 0.49497474683058323,
+  "average_solver_iterations": 12.666666666666666
+}
